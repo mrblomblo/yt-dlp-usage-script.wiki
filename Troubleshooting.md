@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## How to see error messages
 1. Right-click *run.bat* and select *Edit*
 
