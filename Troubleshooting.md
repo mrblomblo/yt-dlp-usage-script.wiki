@@ -11,6 +11,12 @@
 
 ![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/ce6222f4-fb7f-44f1-86f9-0a71565c492d)
 
-**Pro-tip: Keep notepad open so you can undo (Ctrl+Z) the changes and disable “debug mode”!**
+4. Click back on the code and save (Ctrl+S) the file
+
+**Pro-tip: Keep notepad open so you can undo (Ctrl+Z) the changes and disable “debug mode”! (Don't forget to (Ctrl+S) save it)**
 
 Now you can run the file like normal, but with “debug mode” enabled.
+
+It'll look like the photo below, where it doesn't clear the lines after receiving an input or showing an output. There (circled in red) you can see any errors from YT-DLP.
+
+![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/6986094f-4daa-4716-9b5c-1bb45f827cf5)
