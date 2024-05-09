@@ -16,28 +16,28 @@ Here is v2.7 Hotfix of *run.bat* on VirusTotal. If you don't trust me; upload th
 
 ## “run.bat isn't commonly downloaded”
 
-#### Fix - Right-click the file or press the three dots, then press *Keep*.
+Fix - Right-click the file or press the three dots, then press *Keep*.
 
 <img width="360" alt="“run.bat isn't commonly downloaded”" src="https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/614407ba-f77d-4cb5-a5e5-7abed8d08a27">
 
 ## “Make sure you trust run.bat before you open it”
 
-#### Fix - Press *Show more*, then press *Keep anyway*.
+Fix - Press *Show more*, then press *Keep anyway*.
 
 <img width="360" alt="“Make sure you trust run.bat before you open it”" src="https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/71aca22b-7639-4bd2-952b-06749f56c893">
 
 ## “Windows protected your PC”
 
-#### Fix - Press *More info*, then press *Run anyway*. This fix may not be permanent (for that file), if it comes back; check the next problem/fix.
+Fix - Press *More info*, then press *Run anyway*. This fix may not be permanent (for that file), if it comes back; check the next problem/fix.
 
 <img width="360" alt="“Windows protected your PC”" src="https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/fc6f69e8-f07f-41c0-91b0-e61af1242bc2">
 
 ## “Windows protected your PC” (previous warning)
 
-#### Fix - Go to the file's properties, then make sure that *Unblock* (1) is checked, then press *Apply* (2).
+Fix - Go to the file's properties, then make sure that *Unblock* (1) is checked, then press *Apply* (2).
 
 <img width="170" alt="Open properties tab" src="https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/c92275ec-026b-411e-8197-ae7676ff379d">
 <img width="239" alt="Unblock from SmartScreen" src="https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/9a699c24-7d35-4011-8e2d-172cbf6e291c">
 
 ## If you encounter another warning
-### Please create an Issue with the steps needed to recreate them so that I can update this page
+Please create an Issue with the steps needed to recreate them so that I can update this page
