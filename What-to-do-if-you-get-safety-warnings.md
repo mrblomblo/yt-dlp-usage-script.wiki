@@ -1,4 +1,4 @@
-If you have come here; you have probably gotten warned by SmartScreen when trying to download or run *run.bat*. Don't worry, it's safe. You can look through all the code if you don't trust me or YT-DLP.
+If you have come here; you have probably gotten warned by SmartScreen when trying to download or run *run.bat*. Don't worry, it's safe. You can look through all the code if you don't trust my Easy Usage Script or YT-DLP as they're both open source.
 
 If you've used [version 1](https://www.youtube.com/watch?v=HpAnrQbZoC4) previously, and are wondering why that one didn't give you a warning. It's because you made the batch file yourself (with my code), while the new version(s) are batch files that _I_ have created.
 
