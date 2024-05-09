@@ -5,12 +5,11 @@ If you've used [version 1](https://www.youtube.com/watch?v=HpAnrQbZoC4) previous
 Every time you update *run.bat*; you may encounter these warnings again.
 
 _Obligatory safety warning:_ **Please make sure that you trust programs before running them, there is a reason that these warnings exist! If you are unsure of if a program is trusted or safe to run; please search its name, and check what the general consensus is. 
-If you're still unsure, or if you want to make sure that it's safe, you can use something like [VirusTotal](https://www.virustotal.com/gui/home/upload) _(I am not affiliated or sponsored by them)_. Note that these types of sites tend to give a few false positives. If the program is open source (like this project); you can check through the source code.**
+If you're still unsure, or if you want to make sure that it's safe, you can use something like [VirusTotal](https://www.virustotal.com/gui/home/upload) _(I am not affiliated or sponsored by them)_. Note that these types of sites tend to give a few false positives. If the program is open source (like this project); you can check the source code, or ask a trusted person to do so.**
 
-Here is v2.3 of *run.bat* on VirusTotal, if you don't trust me; upload the one that you downloaded.
+Here is v2.7 Hotfix of *run.bat* on VirusTotal. If you don't trust me; upload the one that you downloaded. ([click me to go to the VirusTotal analysis of v2.7 Hotfix](https://www.virustotal.com/gui/file/1ee495e52c78832198078a7d32a1dd308993d0d973defff92e01cb89f66d77d6))
 
-![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/7ee45777-abc3-42c4-955d-e07b4983729b)
-
+![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/9d37512e-8f85-4da8-8fcc-acda44e256a5)
 
 # How to skip or remove the warning(s)
 ### There are different types of warnings that you may encounter, but here are the ones that I encountered:
