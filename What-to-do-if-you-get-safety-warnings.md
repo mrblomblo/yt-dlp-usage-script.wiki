@@ -12,7 +12,7 @@ Here is v2.7 Hotfix of *run.bat* on VirusTotal. If you don't trust me; upload th
 ![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/9d37512e-8f85-4da8-8fcc-acda44e256a5)
 
 # How to skip or remove the warning(s)
-### There are different types of warnings that you may encounter, but here are the ones that I encountered:
+There are different types of warnings that you may encounter, but here are the ones that I encountered:
 
 ## “run.bat isn't commonly downloaded”
 
