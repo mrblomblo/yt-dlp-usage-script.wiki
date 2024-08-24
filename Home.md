@@ -1,1 +1,1 @@
-Welcome to the yt-dlp-usage-script wiki!
+Welcome to the yt-dlp-usage-script wiki! Check the sidebar for the wiki stuff.
