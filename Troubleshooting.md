@@ -20,3 +20,14 @@ Now you can run the file like normal, but with “debug mode” enabled.
 It'll look like the photo below, where it doesn't clear the lines after receiving an input or showing an output. There (circled in red) you can see any errors from YT-DLP.
 
 ![image](https://github.com/mrblomblo/yt-dlp-usage-script/assets/63555404/6986094f-4daa-4716-9b5c-1bb45f827cf5)
+
+---
+
+## Error Messages and Problems & Possible Fixes
+
+### 403 Forbidden
+Possible fix  1 (From [#13](https://github.com/mrblomblo/yt-dlp-usage-script/issues/13)):
+1. Download [*update.bat*](https://github.com/mrblomblo/yt-dlp-usage-script?tab=readme-ov-file#updates)
+2. Update YT-DLP
+
+It should now be working. If it isn't, then you can try updating *run.bat* and *VARS.txt* as well, but I doubt that would make any difference.
